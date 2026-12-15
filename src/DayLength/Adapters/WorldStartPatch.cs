@@ -9,8 +9,9 @@ namespace DayLength.Adapters;
 
 /// <summary>
 /// The chapter sets Toolset.TimeScale before the logic world starts (BattleMain's StartBattle and StartGuide both do,
-/// on every load), and the clock, the disaster countdown and and the clock, the disaster countdown and
-/// timer read it while the world starts and loads the save. BattleLogicWorld.Initialize calls
+/// on every load, after the game's Time Flow setting has scaled the chapter in DifficultyTools.ApplyTimePace), and the
+/// clock, the disaster countdown and every timer read it while the world starts and loads the save. So a day length
+/// set here stacks on Time Flow. BattleLogicWorld.Initialize calls
 /// ChallengeSetupContext.TryConsume first, before any manager starts, so scaling after it lands after the chapter and
 /// before any of them. Running last there lets a mod that starts the world's own settings in the same place
 /// (Customizable Difficulty) set this world's day length first.

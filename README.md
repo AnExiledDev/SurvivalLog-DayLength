@@ -19,11 +19,12 @@ It shows no text of its own, so it works with the game set to any language.
 
 - **Actions take longer in real time.** Actions cost game time, and game time now passes more slowly, so with 2x days an action takes twice as long. To keep actions as fast as before, raise the action speeds in the Action Speed mod by the same amount.
 - **The day length is rounded.** The game counts time with a whole number, so the day length you get can be a little off from the one you set. The log shows the length you actually got (see Troubleshooting).
+- **The game's Time Flow setting stacks with it.** Time Flow is on the difficulty screen of a new game. On Relaxed, days at home after the disaster already last 1.5 times as long, and Day Length makes them longer again: Relaxed with a day length of 2 makes those days 3 times as long. The game speeds up your own actions to make up for Time Flow, but not for Day Length.
 - **A new day length starts the next time you load a save.** The save you're playing keeps its current day length until then.
 
 ## Requirements
 
-- Survival Log 1.1.21671. Built and tested on this version. A game update can break it until the mod is updated.
+- Survival Log 1.1.22650. Built and tested on this version. A game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.20.0 or newer. Day Length does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and lets each world keep its own day length.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -52,7 +53,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.daylength.cfg`, created the
 
 Day Length writes to `BepInEx\LogOutput.log`. Check it for these lines:
 
-- `Day Length 0.3.5 started` when the game starts.
+- `Day Length 0.3.6 started` when the game starts.
 - `hooked the world start` right after. A line starting with `could not hook` instead means a game update broke the mod, and days keep their normal length.
 - `days will be Nx as long from the next save load`, where N is your setting. It shows when the game starts and again each time you change the setting.
 - `time scale A -> B, days are Nx as long` each time you load a save. N is the day length you actually got after rounding. If this line is missing, the setting is 1 or the game's clock was already at that speed.

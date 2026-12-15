@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.6
+
+- The readme now says how the game's new Time Flow setting stacks with Day Length.
+- Made for Survival Log 1.1.22650.
+
 ## 0.3.5
 
 - Fixed: after loading one save, a save from another part of the story could start with days at their normal length.
