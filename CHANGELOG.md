@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.7
+
+- Made for Survival Log 1.2.24330.
+- The readme now says how long a day lasts on each of the game's Day Length settings, and how they stack with this mod.
+
 ## 0.3.6
 
 - The readme now says how the game's new Time Flow setting stacks with Day Length.
