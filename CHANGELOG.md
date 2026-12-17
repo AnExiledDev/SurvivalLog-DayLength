@@ -2,7 +2,8 @@
 
 ## 0.3.7
 
-- Made for Survival Log 1.2.24330.
+- **Warning:** needs Exiled's Toolkit 0.20.0 or newer. Update the Toolkit first.
+- Made for Survival Log 1.2.24402.
 - The readme now says how long a day lasts on each of the game's Day Length settings, and how they stack with this mod.
 
 ## 0.3.6

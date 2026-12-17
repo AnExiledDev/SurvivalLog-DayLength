@@ -1,5 +1,5 @@
 Name: Day Length
-Summary: Make every in-game day last longer in real time, anywhere from 0.25x to 10x. Days keep their normal length until you set DayLength. Set it to 2 for days twice as long. Hunger, plant growth, action times and disaster countdowns stretch with the day, so a day still costs the same food and disasters still arrive on the same day. Set it below 1 for shorter days.
+Summary: Make every in-game day last longer in real time, anywhere from 0.25x to 10x. Days keep their normal length until you set DayLength. Set it to 2 for days twice as long. Hunger, plant growth, action times and disaster countdowns stretch with the day, so a day still costs the same food and disasters still arrive on the same day.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img]
@@ -32,7 +32,7 @@ It shows no text of its own, so it works with the game in any language.
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24330. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24402. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.20.0 or newer. Day Length does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and lets each world keep its own day length.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -89,7 +89,7 @@ Day Length 只改变游戏时间流逝的快慢，不会往存档里写入任何
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.2.24330。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24402。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.20.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面修改的设置无需重启游戏即可生效，并让每个存档都可以有自己的昼夜时长。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]
