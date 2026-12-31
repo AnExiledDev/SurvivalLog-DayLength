@@ -13,7 +13,7 @@ A day in Survival Log goes by fast. Day Length slows the game clock by the amoun
 
 Day Length only changes how fast game time passes. It writes nothing into your save and does not edit game files. You can remove it at any time, and the next save you load runs at the normal day length.
 
-It shows no text of its own, so it works with the game set to any language. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
+It shows no text of its own, so it works with the game set to any language. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## Known issues and limits
 

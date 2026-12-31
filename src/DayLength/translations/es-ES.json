@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "language": "es-ES",
+  "name": "Español",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "DayLength.about.Name": {
+      "en": "Day Length",
+      "zh": "昼夜时长",
+      "text": "Ritmo del tiempo"
+    },
+    "DayLength.about.Description": {
+      "en": "Makes each in-game day last longer in real time, from 0.25 to 10 times as long. Hunger, plant growth, disaster countdowns and action times all stretch with the day.",
+      "zh": "让游戏里的每一天在现实中持续更久，可设为 0.25 到 10 倍。饥饿、植物生长、灾难倒计时和动作时间都会随一天一起变长。",
+      "text": "Hace que cada día del juego dure más en tiempo real, de 0.25 a 10 veces su duración. El hambre, el crecimiento de las plantas, las cuentas atrás de los desastres y la duración de las acciones se alargan con el día."
+    },
+    "DayLength.config.Day.DayLength": {
+      "en": "How many times longer each in-game day lasts in real time. 1 is the normal day length and changes nothing. 2 makes a day take twice as long. Hunger and other needs, plant growth, disaster countdowns and action times stretch with the day. To keep actions as fast as before, raise the action speeds in the Action Speed mod by the same amount. From 0.25 to 10. Takes effect the next time you load a save.",
+      "zh": "每个游戏日在现实中持续的倍数。1 为正常的一天长度，不做任何改变。2 表示一天的现实时间变为原来的两倍。饥饿等需求、植物生长、灾难倒计时和动作时间都会随一天变长。如需保持原来的动作速度，请在 Action Speed 模组中把动作速度提高相同的倍数。范围 0.25 到 10。下次读取存档时生效。",
+      "text": "Por cuánto se multiplica la duración de cada día del juego en tiempo real. 1 es la duración normal y no cambia nada. Con 2, un día dura el doble. El hambre y otras necesidades, el crecimiento de las plantas, las cuentas atrás de los desastres y la duración de las acciones se alargan con el día. Para que las acciones sigan siendo tan rápidas como antes, sube en la misma medida las velocidades de acción en el mod Action Speed. De 0.25 a 10. Se aplica la próxima vez que cargues una partida."
+    }
+  }
+}

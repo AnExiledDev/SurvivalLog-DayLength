@@ -18,7 +18,7 @@ It changes nothing until you set DayLength. Set it to 2 and each day lasts twice
 [/list]
 Day Length only changes how fast game time passes. It writes nothing into your save and does not edit game files. You can remove it at any time.
 
-It shows no text of its own, so it works with the game in any language. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
+It shows no text of its own, so it works with the game in any language. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 [size=5]Known issues[/size]
 [list]
@@ -76,7 +76,7 @@ Survival Log 里的一天过得很快。Day Length 会放慢游戏时钟，让�
 [/list]
 Day Length 只改变游戏时间流逝的快慢，不会往存档里写入任何内容，也不会修改游戏文件，随时可以移除。
 
-模组本身不显示任何文字，所以游戏设为任何语言都能用。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
+模组本身不显示任何文字，所以游戏设为任何语言都能用。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本（西班牙文需要 0.53.1）。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [size=5]已知问题[/size]
 [list]
